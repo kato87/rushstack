@@ -20,7 +20,7 @@
     "html-webpack-plugin": "~4.5.2",
     "lodash": "~4.17.15",
     "webpack-bundle-analyzer": "~4.5.0",
-    "webpack-dev-server": "~4.9.3",
+    "webpack-dev-server": "~5.2.2",
     "webpack": "~4.47.0",
     "local-node-rig": "workspace:*"
   }
